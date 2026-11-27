@@ -4,7 +4,7 @@
 - [x] Backend: engine (enforcement, simulator, requests, recommendations, calibration), SCIM + Budgets integrations, Lakebase/SQLite store
 - [x] Frontend: My Genie, Overview, Approvals, Recommendations, Budget policy, Activity
 - [x] Local end-to-end test (block → request → approve → unblocked; policy payloads; recommendations)
-- [x] Re-auth `fevm-serverless-nal` (refresh token expired)
+- [x] Re-auth the demo workspace CLI profile (refresh token expired)
 - [x] `provision.py identity`: tier groups + 24 demo SPs
 - [x] `provision.py usage`: UC seed table
 - [x] Lakebase project `genie-budget` + database `genie_budget` + app SP role

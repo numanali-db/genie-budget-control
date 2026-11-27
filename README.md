@@ -88,6 +88,9 @@ cd ../backend && .venv/bin/uvicorn app.main:app --port 8000   # http://localhost
 For UI hot reload, run `npm run dev` in `frontend` and open http://localhost:5173 (it proxies `/api`).
 
 ## Deploy
+> **Change the CLI profile first.** `deploy.sh` and `setup/provision.py` default to a placeholder profile,
+> `my-demo-workspace`. Set `PROFILE` to your own Databricks CLI profile (from `~/.databrickscfg`) or change the default in both files.
+
 ```bash
 export PROFILE=<your-cli-profile>
 backend/.venv/bin/python setup/provision.py identity                         # groups + demo SPs

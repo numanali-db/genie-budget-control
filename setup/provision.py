@@ -23,7 +23,8 @@ from databricks.sdk.service import iam  # noqa: E402
 
 from app import data  # noqa: E402
 
-PROFILE = os.environ.get("PROFILE", "fevm-serverless-nal")
+# CHANGE ME: set to your own Databricks CLI profile (see ~/.databrickscfg), or export PROFILE=... before running.
+PROFILE = os.environ.get("PROFILE", "my-demo-workspace")
 MAP_PATH = os.path.join(os.path.dirname(__file__), "..", "backend", "identity_map.json")
 w = WorkspaceClient(profile=PROFILE)
 

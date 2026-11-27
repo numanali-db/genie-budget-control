@@ -1,11 +1,12 @@
 #!/usr/bin/env bash
 # Build the UI, stage a clean source tree, render app.yaml, sync and deploy.
-#   PROFILE=fevm-serverless-nal USAGE_TABLE=cat.genie_budget.genie_usage_daily \
+#   PROFILE=my-demo-workspace USAGE_TABLE=cat.genie_budget.genie_usage_daily \
 #   PGHOST=ep-...database.us-east-1.cloud.databricks.com \
 #   LAKEBASE_ENDPOINT=projects/genie-budget/branches/production/endpoints/primary ./deploy.sh
 set -euo pipefail
 cd "$(dirname "$0")"
-PROFILE=${PROFILE:-fevm-serverless-nal}
+# CHANGE ME: set to your own Databricks CLI profile (see ~/.databrickscfg), or pass PROFILE=... on the command line.
+PROFILE=${PROFILE:-my-demo-workspace}
 APP_NAME=${APP_NAME:-genie-budget-control}
 ME=$(databricks current-user me -p "$PROFILE" -o json | python3 -c 'import sys,json;print(json.load(sys.stdin)["userName"])')
 DEST=/Workspace/Users/$ME/$APP_NAME
