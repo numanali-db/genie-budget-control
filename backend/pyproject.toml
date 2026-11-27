@@ -1,0 +1,10 @@
+[project]
+name = "genie-budget-control"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.115",
+  "uvicorn>=0.30",
+  "databricks-sdk>=0.40.0,<0.140.0",
+  "psycopg2-binary==2.9.9",
+]

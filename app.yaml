@@ -1,0 +1,22 @@
+command: ["uvicorn", "app.main:app", "--app-dir", "backend", "--host", "0.0.0.0", "--port", "8000"]
+
+env:
+  # "live" = real SCIM PATCH on the genie-tier-* groups (needs identity_map.json + group manager role)
+  - name: GROUP_SYNC
+    value: "live"
+  # "live" needs an account-admin SP (ACCOUNT_CLIENT_ID/SECRET) + budget ids in identity_map.json
+  - name: ACCOUNT_BUDGETS
+    value: "sim"
+  - name: LLM_ENDPOINT
+    value: "databricks-claude-sonnet-4-5"
+  - name: DATABRICKS_WAREHOUSE_ID
+    valueFrom: sql-warehouse
+  - name: USAGE_TABLE
+    value: "${USAGE_TABLE}"
+  # Lakebase (Postgres) — requests, audit trail, tier state
+  - name: PGHOST
+    value: "${PGHOST}"
+  - name: PGDATABASE
+    value: "genie_budget"
+  - name: LAKEBASE_ENDPOINT
+    value: "${LAKEBASE_ENDPOINT}"

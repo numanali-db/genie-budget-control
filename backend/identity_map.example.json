@@ -1,0 +1,142 @@
+{
+  "_comment": "Template. Generated for real by `setup/provision.py identity` as backend/identity_map.json (gitignored).",
+  "host": "https://<workspace-host>",
+  "account_id": "<account-id>",
+  "workspace_id": "<workspace-id>",
+  "groups": {
+    "explorer": {
+      "id": "<explorer-group-id>",
+      "display": "genie-tier-explorer"
+    },
+    "practitioner": {
+      "id": "<practitioner-group-id>",
+      "display": "genie-tier-practitioner"
+    },
+    "power": {
+      "id": "<power-group-id>",
+      "display": "genie-tier-power"
+    }
+  },
+  "users": {
+    "priya.shah": {
+      "id": "<sp-id>",
+      "application_id": "<sp-application-id>",
+      "display": "Genie demo · Priya Shah"
+    },
+    "tom.okafor": {
+      "id": "<sp-id>",
+      "application_id": "<sp-application-id>",
+      "display": "Genie demo · Tom Okafor"
+    },
+    "lena.fischer": {
+      "id": "<sp-id>",
+      "application_id": "<sp-application-id>",
+      "display": "Genie demo · Lena Fischer"
+    },
+    "sam.reid": {
+      "id": "<sp-id>",
+      "application_id": "<sp-application-id>",
+      "display": "Genie demo · Sam Reid"
+    },
+    "aisha.khan": {
+      "id": "<sp-id>",
+      "application_id": "<sp-application-id>",
+      "display": "Genie demo · Aisha Khan"
+    },
+    "diego.ramos": {
+      "id": "<sp-id>",
+      "application_id": "<sp-application-id>",
+      "display": "Genie demo · Diego Ramos"
+    },
+    "hannah.lee": {
+      "id": "<sp-id>",
+      "application_id": "<sp-application-id>",
+      "display": "Genie demo · Hannah Lee"
+    },
+    "omar.haddad": {
+      "id": "<sp-id>",
+      "application_id": "<sp-application-id>",
+      "display": "Genie demo · Omar Haddad"
+    },
+    "grace.wu": {
+      "id": "<sp-id>",
+      "application_id": "<sp-application-id>",
+      "display": "Genie demo · Grace Wu"
+    },
+    "ben.carter": {
+      "id": "<sp-id>",
+      "application_id": "<sp-application-id>",
+      "display": "Genie demo · Ben Carter"
+    },
+    "maya.patel": {
+      "id": "<sp-id>",
+      "application_id": "<sp-application-id>",
+      "display": "Genie demo · Maya Patel"
+    },
+    "jonas.berg": {
+      "id": "<sp-id>",
+      "application_id": "<sp-application-id>",
+      "display": "Genie demo · Jonas Berg"
+    },
+    "chloe.martin": {
+      "id": "<sp-id>",
+      "application_id": "<sp-application-id>",
+      "display": "Genie demo · Chloe Martin"
+    },
+    "ravi.iyer": {
+      "id": "<sp-id>",
+      "application_id": "<sp-application-id>",
+      "display": "Genie demo · Ravi Iyer"
+    },
+    "zoe.adams": {
+      "id": "<sp-id>",
+      "application_id": "<sp-application-id>",
+      "display": "Genie demo · Zoe Adams"
+    },
+    "kenji.sato": {
+      "id": "<sp-id>",
+      "application_id": "<sp-application-id>",
+      "display": "Genie demo · Kenji Sato"
+    },
+    "nora.walsh": {
+      "id": "<sp-id>",
+      "application_id": "<sp-application-id>",
+      "display": "Genie demo · Nora Walsh"
+    },
+    "marcus.chen": {
+      "id": "<sp-id>",
+      "application_id": "<sp-application-id>",
+      "display": "Genie demo · Marcus Chen"
+    },
+    "elena.rossi": {
+      "id": "<sp-id>",
+      "application_id": "<sp-application-id>",
+      "display": "Genie demo · Elena Rossi"
+    },
+    "felix.braun": {
+      "id": "<sp-id>",
+      "application_id": "<sp-application-id>",
+      "display": "Genie demo · Felix Braun"
+    },
+    "ivy.nguyen": {
+      "id": "<sp-id>",
+      "application_id": "<sp-application-id>",
+      "display": "Genie demo · Ivy Nguyen"
+    },
+    "leo.martins": {
+      "id": "<sp-id>",
+      "application_id": "<sp-application-id>",
+      "display": "Genie demo · Leo Martins"
+    },
+    "sofia.garcia": {
+      "id": "<sp-id>",
+      "application_id": "<sp-application-id>",
+      "display": "Genie demo · Sofia Garcia"
+    },
+    "arjun.mehta": {
+      "id": "<sp-id>",
+      "application_id": "<sp-application-id>",
+      "display": "Genie demo · Arjun Mehta"
+    }
+  }
+}
